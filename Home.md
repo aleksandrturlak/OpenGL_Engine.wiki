@@ -1,6 +1,7 @@
 Welcome to the 2D_OpenGL_Engine wiki!
 
-I've been making this game engine for a year * 0.5f .
+I've been making this game engine for a (year * 0.5f).
+
 And now engine has:
 * Simple sprite animation component
 * Collision component
